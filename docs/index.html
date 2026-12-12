@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#269ff7">
+  <title>Mini Games</title>
+  <link rel="icon" href="icons/pearl-spin.webp">
+  <link rel="stylesheet" href="lobby.css">
+</head>
+<body>
+  <main>
+    <h1 aria-label="Mini Games">
+      <svg aria-hidden="true" viewBox="0 0 640 168" stroke-linejoin="round" fill="none">
+        <defs>
+          <linearGradient id="sun" x2="0" y2="1">
+            <stop stop-color="#fff89e"/><stop offset=".46" stop-color="#ffe64b"/>
+            <stop offset=".52" stop-color="#ffd52a"/><stop offset="1" stop-color="#ffab19"/>
+          </linearGradient>
+          <linearGradient id="ice" x2="0" y2="1">
+            <stop offset=".4" stop-color="white"/><stop offset="1" stop-color="#b5efff"/>
+          </linearGradient>
+          <text id="mini" y="115" transform="rotate(-5 160 80) translate(57 0) scale(.787 1)">MINI</text>
+          <text id="games" y="113" transform="rotate(2 428 80) translate(281 0) scale(.869 1)">GAMES</text>
+          <g id="title"><use href="#mini"/><use href="#games"/></g>
+          <path id="spark" d="M0 -19 Q3 -4 15 0 Q3 3 0 19 Q-3 4 -15 0 Q-3 -3 0 -19Z"/>
+        </defs>
+        <g fill="#ffda29" stroke="#fff8c0" stroke-width="3">
+          <use href="#spark" transform="translate(31 66) rotate(-14) scale(1.18)"/>
+          <use href="#spark" transform="translate(608 99) rotate(12)"/>
+        </g>
+        <g fill="white">
+          <use href="#spark" transform="translate(52 32) scale(.53)"/>
+          <use href="#spark" transform="translate(588 31) scale(.76)"/>
+          <circle cx="18" cy="106" r="4.5"/><circle cx="624" cy="64" r="4.7"/>
+        </g>
+        <use href="#title" stroke="#233378" stroke-width="21" transform="translate(0 12)"/>
+        <use href="#title" stroke="#263a84" stroke-width="21"/>
+        <use href="#mini" stroke="#df6517" stroke-width="6" fill="#df6517" transform="translate(0 7)"/>
+        <use href="#games" stroke="#478bee" stroke-width="6" fill="#478bee" transform="translate(0 7)"/>
+        <use href="#title" stroke="#fff" stroke-width="6"/>
+        <use href="#mini" fill="url(#sun)"/>
+        <use href="#games" fill="url(#ice)"/>
+      </svg>
+    </h1>
+    <nav aria-label="Choose a game">
+      <a class="pearl" href="games/pearl-spin/index.html">
+        <span class="icon"><img alt="" src="icons/pearl-spin.webp"></span>
+        <span>Pearl Spin</span>
+      </a>
+      <a class="island" href="games/island-rush/index.html">
+        <span class="icon"><img alt="" src="icons/island-rush.webp"></span>
+        <span>Island Rush</span>
+      </a>
+      <a class="fruit" href="games/fruit-drop/index.html">
+        <span class="icon"><img alt="" src="icons/fruit-drop.webp"></span>
+        <span>Fruit Drop</span>
+      </a>
+      <a class="meow" href="games/meow-alchemy/index.html">
+        <span class="icon"><img alt="" src="icons/meow-alchemy.webp"></span>
+        <span>Meow Alchemy</span>
+      </a>
+      <a class="bay" href="games/boom-bay/index.html">
+        <span class="icon"><img alt="" src="icons/boom-bay.webp"></span>
+        <span>Boom Bay</span>
+      </a>
+    </nav>
+  </main>
+</body>
+</html>
